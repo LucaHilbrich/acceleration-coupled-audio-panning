@@ -4,7 +4,7 @@ Couples a soundscape to self-motion in VR. As a rig moves along a spline, the so
 left/right gain is **ducked in proportion to the rig's forward and lateral acceleration**,
 driven through **Wwise** RTPCs:
 
-- **Forward** (speeding-up) acceleration ducks **both** channels.
+- **Forward** (speeding-up) acceleration ducks **both** channels. (Not used in validation experiment)
 - **Sideways** acceleration ducks the **same-side** channel (under the `Inertia` condition).
 
 It is intended as an **audio-based cybersickness-mitigation** technique for VR locomotion research.
