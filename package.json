@@ -1,0 +1,33 @@
+{
+  "name": "com.example.acceleration-panning",
+  "version": "1.0.0",
+  "displayName": "Acceleration-Coupled Audio Panning",
+  "description": "Couples a soundscape to self-motion in VR: as a rig moves along a spline, the soundscape's left/right gain is ducked in proportion to the rig's forward and lateral acceleration, driven through Wwise RTPCs. Forward acceleration ducks both channels; sideways acceleration ducks the same-side channel. Intended as an audio-based cybersickness-mitigation technique for VR locomotion research. Includes a spline-based mover and a demo scene.",
+  "unity": "6000.0",
+  "dependencies": {
+    "com.unity.splines": "2.7.2",
+    "com.unity.render-pipelines.universal": "17.0.4"
+  },
+  "keywords": [
+    "wwise",
+    "audio",
+    "spatial-audio",
+    "vr",
+    "xr",
+    "cybersickness",
+    "panning",
+    "spline",
+    "locomotion"
+  ],
+  "author": {
+    "name": "Anonymous"
+  },
+  "license": "MIT",
+  "samples": [
+    {
+      "displayName": "Demo",
+      "description": "A demo scene where an XR rig rides a spline and the soundscape ducks with acceleration. Includes a DemoDriver, slimmed demo assets and Android (Quest) SoundBanks. Requires Wwise, XRI Starter Assets and TMP (see README).",
+      "path": "Samples~/Demo"
+    }
+  ]
+}

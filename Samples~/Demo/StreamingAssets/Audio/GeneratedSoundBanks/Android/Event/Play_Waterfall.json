@@ -1,0 +1,61 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Android",
+  "BasePlatform": "Android",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "467174588",
+    "Type": "Event",
+    "GUID": "{651AAFBD-440E-461B-9487-F85F4069FB9A}",
+    "Language": "SFX",
+    "Hash": "{DFA9E20A-0F03-7DA4-6850-A1FDC186C4D7}",
+    "ObjectPath": "Play_Waterfall",
+    "ShortName": "Play_Waterfall",
+    "Path": "Event/Play_Waterfall.bnk",
+    "Media": [
+     {
+      "Id": "639575238",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Ambiance_Waterfall_Calm_Loop_Stereo.wav",
+      "Path": "Media/639575238.wem",
+      "CachePath": "B5/{B5FE2481-FB3D-74E6-637A-CE1053470A8D}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "467174588",
+      "Name": "Play_Waterfall",
+      "ObjectPath": "\\Events\\Ambiance Events\\Play_Waterfall",
+      "GUID": "{651AAFBD-440E-461B-9487-F85F4069FB9A}",
+      "MaxAttenuation": "50",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "639575238"
+       }
+      ],
+      "AuxBusRefs": [
+       {
+        "Id": "4109362",
+        "Name": "Left",
+        "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Left",
+        "GUID": "{70FBBE59-894C-48F4-A9CE-3F7C3A62B01A}"
+       },
+       {
+        "Id": "3893817417",
+        "Name": "Right",
+        "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Right",
+        "GUID": "{35D7504F-9191-4D60-8FB9-C16E2F14672C}"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{FB314157-488B-4D2A-C3D0-5D2A9DAE948A}"
+ }
+}

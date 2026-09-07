@@ -1,0 +1,37 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Android",
+  "BasePlatform": "Android",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "4109362",
+    "Type": "Bus",
+    "GUID": "{70FBBE59-894C-48F4-A9CE-3F7C3A62B01A}",
+    "Language": "SFX",
+    "Hash": "{459861C6-FA86-CACD-7037-E856FC468055}",
+    "ObjectPath": "Left",
+    "ShortName": "Left",
+    "Path": "Bus/Left.bnk",
+    "AuxBusses": [
+     {
+      "Id": "4109362",
+      "Name": "Left",
+      "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Left",
+      "GUID": "{70FBBE59-894C-48F4-A9CE-3F7C3A62B01A}"
+     }
+    ],
+    "GameParameters": [
+     {
+      "Id": "1708047605",
+      "Name": "Soundscape_L_Gain",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Soundscape_L_Gain",
+      "GUID": "{B91B063D-C9C1-4BFD-A52F-83E36B402E37}"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{FDBC5292-86ED-1763-D5D4-5EAB78F037D4}"
+ }
+}

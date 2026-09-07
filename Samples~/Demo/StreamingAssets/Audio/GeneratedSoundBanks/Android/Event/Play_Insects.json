@@ -1,0 +1,63 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Android",
+  "BasePlatform": "Android",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "1213995237",
+    "Type": "Event",
+    "GUID": "{94DC3465-D452-497E-9FAE-0F630AA16EF4}",
+    "Language": "SFX",
+    "Hash": "{359362E1-3A52-236A-222E-0995153AC37F}",
+    "ObjectPath": "Play_Insects",
+    "ShortName": "Play_Insects",
+    "Path": "Event/Play_Insects.bnk",
+    "Media": [
+     {
+      "Id": "407044968",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Insects.wav",
+      "Path": "Media/407044968.wem",
+      "CachePath": "D8/{D86D7091-FEC5-FF82-3E45-D47B4B11BD84}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "1213995237",
+      "Name": "Play_Insects",
+      "ObjectPath": "\\Events\\Ambiance Events\\Play_Insects",
+      "GUID": "{94DC3465-D452-497E-9FAE-0F630AA16EF4}",
+      "MaxAttenuation": "50",
+      "DurationType": "OneShot",
+      "DurationMin": "84",
+      "DurationMax": "84",
+      "MediaRefs": [
+       {
+        "Id": "407044968"
+       }
+      ],
+      "AuxBusRefs": [
+       {
+        "Id": "4109362",
+        "Name": "Left",
+        "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Left",
+        "GUID": "{70FBBE59-894C-48F4-A9CE-3F7C3A62B01A}"
+       },
+       {
+        "Id": "3893817417",
+        "Name": "Right",
+        "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Right",
+        "GUID": "{35D7504F-9191-4D60-8FB9-C16E2F14672C}"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{A2A6F278-532C-CEB8-4DAF-613E4A531537}"
+ }
+}

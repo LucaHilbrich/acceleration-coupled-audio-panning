@@ -1,0 +1,61 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Android",
+  "BasePlatform": "Android",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "3274871006",
+    "Type": "Event",
+    "GUID": "{177178D4-BA1A-444B-B05B-335523D9F4A6}",
+    "Language": "SFX",
+    "Hash": "{C4E2D175-63E4-020C-EBD7-B21DE80BA1C3}",
+    "ObjectPath": "Play_CicadasHigh",
+    "ShortName": "Play_CicadasHigh",
+    "Path": "Event/Play_CicadasHigh.bnk",
+    "Media": [
+     {
+      "Id": "504273922",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Ambiance_Cicadas_Loop_Stereo.wav",
+      "Path": "Media/504273922.wem",
+      "CachePath": "CF/{CFD4C1B8-30ED-1382-7558-84C921FC69CC}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3274871006",
+      "Name": "Play_CicadasHigh",
+      "ObjectPath": "\\Events\\Ambiance Events\\Play_CicadasHigh",
+      "GUID": "{177178D4-BA1A-444B-B05B-335523D9F4A6}",
+      "MaxAttenuation": "50",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "504273922"
+       }
+      ],
+      "AuxBusRefs": [
+       {
+        "Id": "4109362",
+        "Name": "Left",
+        "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Left",
+        "GUID": "{70FBBE59-894C-48F4-A9CE-3F7C3A62B01A}"
+       },
+       {
+        "Id": "3893817417",
+        "Name": "Right",
+        "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Right",
+        "GUID": "{35D7504F-9191-4D60-8FB9-C16E2F14672C}"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{38C800F2-C01D-FCC0-3200-2A44AAD97791}"
+ }
+}

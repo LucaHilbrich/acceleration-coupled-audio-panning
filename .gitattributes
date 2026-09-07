@@ -1,0 +1,15 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Treat Unity binary/asset formats as binary so Git does not mangle them.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.exr binary
+*.fbx binary
+*.obj binary
+*.bnk binary
+*.wem binary
+*.asset binary
+*.unity binary
+*.terrainlayer binary

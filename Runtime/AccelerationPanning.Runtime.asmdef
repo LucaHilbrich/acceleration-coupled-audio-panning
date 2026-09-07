@@ -1,0 +1,17 @@
+{
+    "name": "AccelerationPanning.Runtime",
+    "rootNamespace": "",
+    "references": [
+        "Unity.Splines",
+        "AK.Wwise.Unity.API"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

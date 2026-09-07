@@ -1,0 +1,60 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Android",
+  "BasePlatform": "Android",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "1020223172",
+    "Type": "Event",
+    "GUID": "{B2CF2213-93F9-468F-9559-90B30CCCD6AC}",
+    "Language": "SFX",
+    "Hash": "{253076B0-99C5-A233-2AC5-782DC94EBADC}",
+    "ObjectPath": "Play_Wind",
+    "ShortName": "Play_Wind",
+    "Path": "Event/Play_Wind.bnk",
+    "Media": [
+     {
+      "Id": "429805071",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Wind2.wav",
+      "Path": "Media/429805071.wem",
+      "CachePath": "24/{2491F781-A43A-5C61-42D5-939714C0E0E0}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "1020223172",
+      "Name": "Play_Wind",
+      "ObjectPath": "\\Events\\Ambiance Events\\Play_Wind",
+      "GUID": "{B2CF2213-93F9-468F-9559-90B30CCCD6AC}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "429805071"
+       }
+      ],
+      "AuxBusRefs": [
+       {
+        "Id": "4109362",
+        "Name": "Left",
+        "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Left",
+        "GUID": "{70FBBE59-894C-48F4-A9CE-3F7C3A62B01A}"
+       },
+       {
+        "Id": "3893817417",
+        "Name": "Right",
+        "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Right",
+        "GUID": "{35D7504F-9191-4D60-8FB9-C16E2F14672C}"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{52BF242C-BC0D-778D-467E-8421DFC79CE2}"
+ }
+}

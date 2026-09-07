@@ -1,0 +1,3 @@
+Event	ID	Name			Wwise Object Path	Notes
+	1020223172	Play_Wind			\Ambiance Events\Play_Wind	
+

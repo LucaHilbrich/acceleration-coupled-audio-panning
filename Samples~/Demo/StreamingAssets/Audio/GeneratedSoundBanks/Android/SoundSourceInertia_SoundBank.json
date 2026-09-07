@@ -1,0 +1,21 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Android",
+  "BasePlatform": "Android",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "337217971",
+    "Type": "User",
+    "GUID": "{3C4DBEFC-B00E-4491-B3B2-F086C2CFBF48}",
+    "Language": "SFX",
+    "Hash": "{F0A70F6E-9BC0-3E93-7523-69017F580A60}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\SoundSourceInertia_SoundBank",
+    "ShortName": "SoundSourceInertia_SoundBank",
+    "Path": "SoundSourceInertia_SoundBank.bnk"
+   }
+  ],
+  "FileHash": "{177E9A1E-87C1-B78D-AFF6-B18FA86185F9}"
+ }
+}

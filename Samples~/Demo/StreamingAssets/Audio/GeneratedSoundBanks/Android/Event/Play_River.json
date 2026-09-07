@@ -1,0 +1,61 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Android",
+  "BasePlatform": "Android",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "1498169336",
+    "Type": "Event",
+    "GUID": "{D827A26F-3A34-487B-8537-AF7DD8B83675}",
+    "Language": "SFX",
+    "Hash": "{D60B1868-BDB4-354E-AB5B-59B388BCCC9A}",
+    "ObjectPath": "Play_River",
+    "ShortName": "Play_River",
+    "Path": "Event/Play_River.bnk",
+    "Media": [
+     {
+      "Id": "521617181",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Ambiance_River_Moderate_Loop_Stereo.wav",
+      "Path": "Media/521617181.wem",
+      "CachePath": "B0/{B048D09D-28D9-05CF-C8CF-70558E2CCFA4}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "1498169336",
+      "Name": "Play_River",
+      "ObjectPath": "\\Events\\Ambiance Events\\Play_River",
+      "GUID": "{D827A26F-3A34-487B-8537-AF7DD8B83675}",
+      "MaxAttenuation": "50",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "521617181"
+       }
+      ],
+      "AuxBusRefs": [
+       {
+        "Id": "4109362",
+        "Name": "Left",
+        "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Left",
+        "GUID": "{70FBBE59-894C-48F4-A9CE-3F7C3A62B01A}"
+       },
+       {
+        "Id": "3893817417",
+        "Name": "Right",
+        "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Right",
+        "GUID": "{35D7504F-9191-4D60-8FB9-C16E2F14672C}"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{324B6CE0-87BC-6B3B-5C5A-C98944138315}"
+ }
+}

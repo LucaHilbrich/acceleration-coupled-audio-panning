@@ -1,0 +1,6 @@
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	1747061723	Soundscape_R_Gain			\Default Work Unit\Soundscape_R_Gain	
+
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	3893817417	Right			\Default Work Unit\Main Audio Bus\Right	
+

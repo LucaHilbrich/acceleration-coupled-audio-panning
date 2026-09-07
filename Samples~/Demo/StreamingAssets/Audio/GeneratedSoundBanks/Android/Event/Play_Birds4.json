@@ -1,0 +1,63 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Android",
+  "BasePlatform": "Android",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "3591932010",
+    "Type": "Event",
+    "GUID": "{4BFD865F-FFD0-4C86-9776-E18F3026D268}",
+    "Language": "SFX",
+    "Hash": "{D89CEA92-3618-BB18-952F-084DB0B7A055}",
+    "ObjectPath": "Play_Birds4",
+    "ShortName": "Play_Birds4",
+    "Path": "Event/Play_Birds4.bnk",
+    "Media": [
+     {
+      "Id": "189526966",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Birds4.wav",
+      "Path": "Media/189526966.wem",
+      "CachePath": "49/{49F4F10F-AB95-DA7F-E7BC-BF3059FBE42C}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3591932010",
+      "Name": "Play_Birds4",
+      "ObjectPath": "\\Events\\Ambiance Events\\Play_Birds4",
+      "GUID": "{4BFD865F-FFD0-4C86-9776-E18F3026D268}",
+      "MaxAttenuation": "50",
+      "DurationType": "OneShot",
+      "DurationMin": "209.71501",
+      "DurationMax": "209.71501",
+      "MediaRefs": [
+       {
+        "Id": "189526966"
+       }
+      ],
+      "AuxBusRefs": [
+       {
+        "Id": "4109362",
+        "Name": "Left",
+        "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Left",
+        "GUID": "{70FBBE59-894C-48F4-A9CE-3F7C3A62B01A}"
+       },
+       {
+        "Id": "3893817417",
+        "Name": "Right",
+        "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Right",
+        "GUID": "{35D7504F-9191-4D60-8FB9-C16E2F14672C}"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{9D26F5C0-3176-5C05-0FC2-18A807A1E81B}"
+ }
+}

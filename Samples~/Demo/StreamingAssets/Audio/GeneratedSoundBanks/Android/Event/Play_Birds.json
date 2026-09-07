@@ -1,0 +1,61 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Android",
+  "BasePlatform": "Android",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "3025897706",
+    "Type": "Event",
+    "GUID": "{5B8A9EC7-022D-4B58-BB2A-A02B4C8DF242}",
+    "Language": "SFX",
+    "Hash": "{5160D1C5-2AD9-0A8A-1E21-74D1C3F7D236}",
+    "ObjectPath": "Play_Birds",
+    "ShortName": "Play_Birds",
+    "Path": "Event/Play_Birds.bnk",
+    "Media": [
+     {
+      "Id": "737949535",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Ambiance_Forest_Birds_Loop_Stereo.wav",
+      "Path": "Media/737949535.wem",
+      "CachePath": "E3/{E3E099A8-B91F-F2D9-1BC7-47F841D0E3BE}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3025897706",
+      "Name": "Play_Birds",
+      "ObjectPath": "\\Events\\Ambiance Events\\Play_Birds",
+      "GUID": "{5B8A9EC7-022D-4B58-BB2A-A02B4C8DF242}",
+      "MaxAttenuation": "50",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "737949535"
+       }
+      ],
+      "AuxBusRefs": [
+       {
+        "Id": "4109362",
+        "Name": "Left",
+        "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Left",
+        "GUID": "{70FBBE59-894C-48F4-A9CE-3F7C3A62B01A}"
+       },
+       {
+        "Id": "3893817417",
+        "Name": "Right",
+        "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Right",
+        "GUID": "{35D7504F-9191-4D60-8FB9-C16E2F14672C}"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{423723A7-F29E-1DFE-28C2-887CB1F0645D}"
+ }
+}

@@ -1,0 +1,3 @@
+Event	ID	Name			Wwise Object Path	Notes
+	3591932010	Play_Birds4			\Ambiance Events\Play_Birds4	
+
