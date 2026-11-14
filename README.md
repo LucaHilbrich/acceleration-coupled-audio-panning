@@ -79,9 +79,9 @@ experiment's session controllers, which are not part of this package.
   `StreamingAssets/Audio` folder into your project's `Assets/StreamingAssets/` (Unity only treats the
   top-level `Assets/StreamingAssets` folder as streaming assets). In the Windows/Mac **Editor** the demo
   is **silent** until you generate desktop banks from a Wwise project exposing the events/RTPCs above.
-- **Terrain layers are not included**: the `GROUND` terrain references three `.terrainlayer` assets that
-  are not part of the sample, so it renders with URP's default untextured terrain look. Assign your
-  own layers under *Terrain > Paint Texture > Edit Terrain Layers* if you want a textured ground.
+- The `GROUND` terrain uses simple stand-in layers (`TerrainLayers/`: grass, dirt, rock) with
+  procedurally generated, tileable cloud-noise textures; the original experiment's terrain textures are
+  not included. Swap in your own under *Terrain > Paint Texture > Edit Terrain Layers*.
 - **Baked lightmaps are not included** (to keep the download small). Re-bake with
   *Window > Rendering > Lighting > Generate Lighting* for baked GI.
 - Demo **textures are down-res'd to 1K** for size.
