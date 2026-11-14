@@ -3089,7 +3089,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0327e79465e1d1148b179ab50d06e6b1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  condition: 0
+  condition: 1
   mover: {fileID: 557819148}
   duckOnForwardAcceleration: 0
   maxForwardAcceleration: 20

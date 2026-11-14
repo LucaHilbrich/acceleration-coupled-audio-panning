@@ -26,7 +26,7 @@
   "samples": [
     {
       "displayName": "Demo",
-      "description": "A demo scene where an XR rig rides a spline and the soundscape ducks with acceleration. Includes a DemoDriver, slimmed demo assets and Android (Quest) SoundBanks. Requires Wwise, XRI Starter Assets and TMP (see README).",
+      "description": "A demo scene where an XR rig rides a spline and the soundscape ducks with acceleration. Includes a DemoDriver, slimmed demo assets and Android (Quest) SoundBanks. Requires Wwise, XRI Starter Assets, TMP and Cinemachine (see README).",
       "path": "Samples~/Demo"
     }
   ]
