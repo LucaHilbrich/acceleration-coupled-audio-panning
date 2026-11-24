@@ -34,6 +34,10 @@ It is intended as an **audio-based cybersickness-mitigation** technique for VR l
   - **XR Interaction Toolkit 3.0.7** + its **Starter Assets** sample (the scene uses the XR Origin
     rig from it): *Package Manager > XR Interaction Toolkit > Samples > Starter Assets > Import*.
   - **TextMesh Pro** essentials: *Window > TextMeshPro > Import TMP Essential Resources*.
+  - **Cinemachine 3.x** (`com.unity.cinemachine`, tested with 3.1.6): the scene's camera uses
+    `CinemachineBrain` and the spline uses `CinemachineSplineSmoother`.
+  - The project must use **URP** (a Universal Render Pipeline asset assigned in *Graphics* and
+    *Quality* settings); the demo materials and Shader Graph are URP-only.
 
 ## Installation
 
@@ -65,8 +69,19 @@ ducks with acceleration. `DemoDriver` starts the movement automatically — it s
 experiment's session controllers, which are not part of this package.
 
 **Notes on the sample**
-- The bundled SoundBanks are built for **Android (Quest)**. In the Windows/Mac **Editor** the demo
+- The demo's `WwiseController` is set to the **`Inertia`** condition, so lateral acceleration ducks
+  the soundscape out of the box. Switch it to `Base` to compare against no ducking.
+- The scene uses the standard Wwise Unity integration components (`AkInitializer`, `AkBank`,
+  `AkAmbient`, `AkGameObj`, `AkAudioListener`). The event and bank references they need ship with the
+  sample under `WwiseReferences/`, so the `AkAmbient` emitters load each event's auto-defined
+  SoundBank without a connected Wwise project.
+- The bundled SoundBanks are built for **Android (Quest)**. To use them, copy the sample's
+  `StreamingAssets/Audio` folder into your project's `Assets/StreamingAssets/` (Unity only treats the
+  top-level `Assets/StreamingAssets` folder as streaming assets). In the Windows/Mac **Editor** the demo
   is **silent** until you generate desktop banks from a Wwise project exposing the events/RTPCs above.
+- The `GROUND` terrain uses simple stand-in layers (`TerrainLayers/`: grass, dirt, rock) with
+  procedurally generated, tileable cloud-noise textures; the original experiment's terrain textures are
+  not included. Swap in your own under *Terrain > Paint Texture > Edit Terrain Layers*.
 - **Baked lightmaps are not included** (to keep the download small). Re-bake with
   *Window > Rendering > Lighting > Generate Lighting* for baked GI.
 - Demo **textures are down-res'd to 1K** for size.

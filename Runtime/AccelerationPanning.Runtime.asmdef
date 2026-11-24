@@ -3,6 +3,7 @@
     "rootNamespace": "",
     "references": [
         "Unity.Splines",
+        "Unity.Mathematics",
         "AK.Wwise.Unity.API"
     ],
     "includePlatforms": [],
